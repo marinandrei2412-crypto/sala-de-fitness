@@ -1,0 +1,272 @@
+/* Stiluri proprii MOVE Studio. Bootstrap se ocupă de grid și componente. */
+
+body {
+    font-family: "Lato", Arial, sans-serif;
+    color: #26352c;
+    margin: 0;
+    padding-top: 56px;
+}
+
+/* Meniu */
+.navbar-brand {
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.navbar-brand span,
+.footer h2 span {
+    color: #9bd36a;
+}
+
+.nav-link {
+    margin-left: 12px;
+}
+
+/* Carusel și header */
+.imagine-carusel {
+    height: 620px;
+    object-fit: cover;
+}
+
+.carousel-item {
+    position: relative;
+}
+
+.strat-intunecare {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.08));
+}
+
+.text-carusel {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.text-carusel .container {
+}
+
+.text-carusel p {
+    font-size: 16px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.text-carusel h1 {
+    font-size: 52px;
+    font-weight: 900;
+    margin-bottom: 25px;
+}
+
+/* Secțiuni */
+.sectiune {
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+.fundal-deschis {
+    background-color: #f1f5ef;
+}
+
+.sectiune h2 {
+    font-size: 32px;
+    font-weight: 900;
+    margin-bottom: 18px;
+}
+
+.sectiune p {
+    line-height: 1.7;
+}
+
+.subtitlu {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.imagine-sectiune {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.statistici {
+    margin-top: 45px;
+}
+
+.statistica {
+    background-color: white;
+    padding: 20px 10px;
+    border-radius: 6px;
+    height: 100%;
+}
+
+.statistica h3 {
+    color: #43834b;
+    font-size: 28px;
+    font-weight: 900;
+}
+
+.statistica p {
+    margin-bottom: 0;
+}
+
+.titlu-sectiune {
+    margin-bottom: 35px;
+}
+
+.titlu-sectiune p {
+    color: #65736a;
+}
+
+/* Carduri */
+.card {
+    border: 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.imagine-card {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-title {
+    font-weight: 900;
+}
+
+.card-abonament .card-body {
+    padding: 22px;
+}
+
+.pret {
+    color: #43834b;
+    font-size: 25px;
+    font-weight: 900;
+}
+
+.pret span {
+    color: #65736a;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.nota-pret {
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+/* Efect simplu la trecerea mouse-ului, conform cursului CSS */
+.card:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16);
+}
+
+/* Footer */
+.footer {
+    background-color: #1d2b22;
+    color: white;
+    padding-top: 55px;
+    padding-bottom: 15px;
+}
+
+.footer h2 {
+    font-size: 25px;
+    font-weight: 900;
+}
+
+.footer h3 {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.footer p {
+    color: #d7e0d8;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: #9bd36a;
+}
+
+.footer i {
+    margin-right: 8px;
+}
+
+.social-link {
+    display: inline-block;
+    font-size: 22px;
+    margin-right: 15px;
+    padding: 8px;
+}
+
+.copyright {
+    border-top: 1px solid #536257;
+    margin-top: 30px;
+    padding-top: 18px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Responsive: pe ecrane mici imaginile și titlurile sunt redimensionate */
+@media (max-width: 768px) {
+    .imagine-carusel {
+        height: 500px;
+    }
+
+    .text-carusel h1 {
+        font-size: 38px;
+    }
+
+    .text-carusel .container {
+}
+
+.text-carusel p {
+        font-size: 13px;
+    }
+
+    .sectiune {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+}
+
+@media (max-width: 576px) {
+    body {
+        padding-top: 56px;
+    }
+
+    .imagine-carusel {
+        height: 420px;
+    }
+
+    .text-carusel h1 {
+        font-size: 32px;
+    }
+
+    .text-carusel .btn {
+        font-size: 15px;
+    }
+
+    .sectiune h2 {
+        font-size: 27px;
+    }
+
+    .imagine-sectiune {
+        height: 260px;
+    }
+}
