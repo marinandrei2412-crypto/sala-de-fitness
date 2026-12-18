@@ -1,26 +1,39 @@
 <!DOCTYPE html>
 <html lang="ro">
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="author" content="MOVE Studio">
-    <meta name="description" content="MOVE Studio – sală de fitness și studio de yoga. Descoperă clasele și abonamentele noastre.">
+    <meta name="description"
+        content="MOVE Studio – sală de fitness și studio de yoga. Descoperă clasele și abonamentele noastre.">
     <meta name="keywords" content="fitness, yoga, sală, antrenamente, abonamente">
     <title>MOVE Studio | Fitness și Yoga</title>
 
-    <!-- Bootstrap 5.3.9: CSS-ul oficial din documentație -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 
-    <!-- Fișierul CSS propriu -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <!-- MENIU DE NAVIGARE -->
+
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
         <div class="container">
             <a class="navbar-brand" href="index.html">MOVE <span>STUDIO</span></a>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meniuPrincipal" aria-controls="meniuPrincipal" aria-expanded="false" aria-label="Deschide meniul">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meniuPrincipal"
+                aria-controls="meniuPrincipal" aria-expanded="false" aria-label="Deschide meniul">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
@@ -36,44 +49,56 @@
         </div>
     </nav>
 
-    <!-- HEADER CU CARUSEL: cinci imagini din arhiva primită -->
+
     <header id="acasa">
         <div id="caruselMove" class="carousel slide" data-bs-ride="carousel">
             <div class="carousel-indicators">
-                <button type="button" data-bs-target="#caruselMove" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Prima imagine"></button>
-                <button type="button" data-bs-target="#caruselMove" data-bs-slide-to="1" aria-label="A doua imagine"></button>
-                <button type="button" data-bs-target="#caruselMove" data-bs-slide-to="2" aria-label="A treia imagine"></button>
-                <button type="button" data-bs-target="#caruselMove" data-bs-slide-to="3" aria-label="A patra imagine"></button>
-                <button type="button" data-bs-target="#caruselMove" data-bs-slide-to="4" aria-label="A cincea imagine"></button>
+                <button type="button" data-bs-target="#caruselMove" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Prima imagine"></button>
+                <button type="button" data-bs-target="#caruselMove" data-bs-slide-to="1"
+                    aria-label="A doua imagine"></button>
+                <button type="button" data-bs-target="#caruselMove" data-bs-slide-to="2"
+                    aria-label="A treia imagine"></button>
+                <button type="button" data-bs-target="#caruselMove" data-bs-slide-to="3"
+                    aria-label="A patra imagine"></button>
+                <button type="button" data-bs-target="#caruselMove" data-bs-slide-to="4"
+                    aria-label="A cincea imagine"></button>
             </div>
 
             <div class="carousel-inner">
                 <div class="carousel-item active">
-                    <img src="assets/fitness-dumbbells.jpg" class="d-block w-100 imagine-carusel" alt="Femeie care se antrenează cu gantere într-o sală de fitness">
+                    <img src="assets/fitness-dumbbells.jpg" class="d-block w-100 imagine-carusel"
+                        alt="Femeie care se antrenează cu gantere într-o sală de fitness">
                     <div class="strat-intunecare"></div>
                 </div>
                 <div class="carousel-item">
-                    <img src="assets/fitness-grup.jpg" class="d-block w-100 imagine-carusel" alt="Grup de sportive care participă la un antrenament de fitness">
+                    <img src="assets/fitness-grup.jpg" class="d-block w-100 imagine-carusel"
+                        alt="Grup de sportive care participă la un antrenament de fitness">
                     <div class="strat-intunecare"></div>
                 </div>
                 <div class="carousel-item">
-                    <img src="assets/yoga.jpg" class="d-block w-100 imagine-carusel" alt="Femeie care execută o poziție de yoga pe saltea">
+                    <img src="assets/yoga.jpg" class="d-block w-100 imagine-carusel"
+                        alt="Femeie care execută o poziție de yoga pe saltea">
                     <div class="strat-intunecare"></div>
                 </div>
                 <div class="carousel-item">
-                    <img src="assets/yoga-apus.jpg" class="d-block w-100 imagine-carusel" alt="Persoană care practică yoga pe plajă la apus">
+                    <img src="assets/yoga-apus.jpg" class="d-block w-100 imagine-carusel"
+                        alt="Persoană care practică yoga pe plajă la apus">
                     <div class="strat-intunecare"></div>
                 </div>
                 <div class="carousel-item">
-                    <img src="assets/yoga-grup.jpg" class="d-block w-100 imagine-carusel" alt="Participante la o clasă de yoga în studio">
+                    <img src="assets/yoga-grup.jpg" class="d-block w-100 imagine-carusel"
+                        alt="Participante la o clasă de yoga în studio">
                     <div class="strat-intunecare"></div>
                 </div>
             </div>
 
-            <button class="carousel-control-prev" type="button" data-bs-target="#caruselMove" data-bs-slide="prev" aria-label="Imaginea anterioară">
+            <button class="carousel-control-prev" type="button" data-bs-target="#caruselMove" data-bs-slide="prev"
+                aria-label="Imaginea anterioară">
                 <span class="carousel-control-prev-icon" aria-hidden="true"></span>
             </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#caruselMove" data-bs-slide="next" aria-label="Imaginea următoare">
+            <button class="carousel-control-next" type="button" data-bs-target="#caruselMove" data-bs-slide="next"
+                aria-label="Imaginea următoare">
                 <span class="carousel-control-next-icon" aria-hidden="true"></span>
             </button>
 
@@ -88,31 +113,55 @@
     </header>
 
     <main>
-        <!-- SECȚIUNEA 1: DESPRE NOI -->
+
         <section id="despre" class="sectiune">
             <div class="container">
                 <div class="row align-items-center g-4">
                     <div class="col-lg-6">
                         <h2>Despre MOVE Studio</h2>
                         <p class="subtitlu">Un loc pentru mișcare, energie și echilibru.</p>
-                        <p>MOVE Studio este un spațiu dedicat persoanelor care vor să aibă un stil de viață activ. Am adus împreună antrenamentele de fitness și clasele de yoga, astfel încât fiecare persoană să poată alege activitatea potrivită.</p>
-                        <p>Indiferent dacă ești la început sau ai deja experiență, te așteptăm într-un mediu prietenos, în care progresul se construiește pas cu pas.</p>
+                        <p>MOVE Studio este un spațiu dedicat persoanelor care vor să aibă un stil de viață activ. Am
+                            adus împreună antrenamentele de fitness și clasele de yoga, astfel încât fiecare persoană să
+                            poată alege activitatea potrivită.</p>
+                        <p>Indiferent dacă ești la început sau ai deja experiență, te așteptăm într-un mediu prietenos,
+                            în care progresul se construiește pas cu pas.</p>
                         <a href="#abonamente" class="btn btn-outline-success">Vezi abonamentele</a>
                     </div>
                     <div class="col-lg-6">
-                        <img src="assets/echipament.jpg" class="img-fluid imagine-sectiune" alt="Gantere și echipament pregătit pentru antrenament">
+                        <img src="assets/echipament.jpg" class="img-fluid imagine-sectiune"
+                            alt="Gantere și echipament pregătit pentru antrenament">
                     </div>
                 </div>
                 <div class="row text-center g-3 statistici">
-                    <div class="col-6 col-md-3"><div class="statistica"><h3>12+</h3><p>clase săptămânale</p></div></div>
-                    <div class="col-6 col-md-3"><div class="statistica"><h3>4</h3><p>tipuri de antrenament</p></div></div>
-                    <div class="col-6 col-md-3"><div class="statistica"><h3>7/7</h3><p>zile de mișcare</p></div></div>
-                    <div class="col-6 col-md-3"><div class="statistica"><h3>100%</h3><p>energie pozitivă</p></div></div>
+                    <div class="col-6 col-md-3">
+                        <div class="statistica">
+                            <h3>12+</h3>
+                            <p>clase săptămânale</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="statistica">
+                            <h3>4</h3>
+                            <p>tipuri de antrenament</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="statistica">
+                            <h3>7/7</h3>
+                            <p>zile de mișcare</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="statistica">
+                            <h3>100%</h3>
+                            <p>energie pozitivă</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- SECȚIUNEA 2: CLASE -->
+
         <section id="clase" class="sectiune fundal-deschis">
             <div class="container">
                 <div class="text-center titlu-sectiune">
@@ -122,66 +171,53 @@
                 <div class="row g-4">
                     <div class="col-sm-6 col-lg-3">
                         <div class="card h-100">
-                            <img src="assets/fitness-forta.jpg" class="card-img-top imagine-card" alt="Sportiv care se antrenează cu haltera">
+                            <img src="assets/fitness-forta.jpg" class="card-img-top imagine-card"
+                                alt="Sportiv care se antrenează cu haltera">
                             <div class="card-body">
                                 <h3 class="card-title h5">Strength</h3>
-                                <p class="card-text">Antrenamente cu greutăți pentru dezvoltarea forței și a rezistenței musculare.</p>
+                                <p class="card-text">Antrenamente cu greutăți pentru dezvoltarea forței și a rezistenței
+                                    musculare.</p>
                             </div>
                         </div>
                     </div>
                     <div class="col-sm-6 col-lg-3">
                         <div class="card h-100">
-                            <img src="assets/fitness-antrenament.jpg" class="card-img-top imagine-card" alt="Persoană care participă la un antrenament de fitness">
+                            <img src="assets/fitness-antrenament.jpg" class="card-img-top imagine-card"
+                                alt="Persoană care participă la un antrenament de fitness">
                             <div class="card-body">
                                 <h3 class="card-title h5">Cardio</h3>
-                                <p class="card-text">Exerciții dinamice care îmbunătățesc rezistența și condiția fizică.</p>
+                                <p class="card-text">Exerciții dinamice care îmbunătățesc rezistența și condiția fizică.
+                                </p>
                             </div>
                         </div>
                     </div>
                     <div class="col-sm-6 col-lg-3">
                         <div class="card h-100">
-                            <img src="assets/yoga-flexibilitate.jpg" class="card-img-top imagine-card" alt="Femeie care execută un exercițiu de întindere inspirat din yoga">
+                            <img src="assets/yoga-flexibilitate.jpg" class="card-img-top imagine-card"
+                                alt="Femeie care execută un exercițiu de întindere inspirat din yoga">
                             <div class="card-body">
                                 <h3 class="card-title h5">Yoga Flow</h3>
-                                <p class="card-text">Mișcări controlate și exerciții de respirație pentru flexibilitate și echilibru.</p>
+                                <p class="card-text">Mișcări controlate și exerciții de respirație pentru flexibilitate
+                                    și echilibru.</p>
                             </div>
                         </div>
                     </div>
                     <div class="col-sm-6 col-lg-3">
                         <div class="card h-100">
-                            <img src="assets/meditatie.jpg" class="card-img-top imagine-card" alt="Persoană care meditează în aer liber">
+                            <img src="assets/meditatie.jpg" class="card-img-top imagine-card"
+                                alt="Persoană care meditează în aer liber">
                             <div class="card-body">
                                 <h3 class="card-title h5">Relaxare</h3>
-                                <p class="card-text">O clasă liniștită, dedicată respirației, concentrării și relaxării.</p>
+                                <p class="card-text">O clasă liniștită, dedicată respirației, concentrării și relaxării.
+                                </p>
                             </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="galerie-fitness">
-                    <div class="text-center titlu-sectiune">
-                        <h2>Descoperă zona de fitness</h2>
-                        <p>Un spațiu pregătit pentru antrenamente, energie și progres.</p>
-                    </div>
-                    <div class="row g-4">
-                        <div class="col-md-4">
-                            <img src="assets/fitness-dumbbells.jpg" class="img-fluid imagine-galerie" alt="Sportivă care se antrenează cu gantere">
-                            <h3 class="h5 mt-3">Antrenamente cu gantere</h3>
-                        </div>
-                        <div class="col-md-4">
-                            <img src="assets/fitness-antrenament.jpg" class="img-fluid imagine-galerie" alt="Femeie care face exerciții cu greutăți în timpul antrenamentului">
-                            <h3 class="h5 mt-3">Exerciții de forță</h3>
-                        </div>
-                        <div class="col-md-4">
-                            <img src="assets/fitness-forta.jpg" class="img-fluid imagine-galerie" alt="Gantere și echipamente pentru antrenamente de forță">
-                            <h3 class="h5 mt-3">Echipamente fitness</h3>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- SECȚIUNEA 3: ABONAMENTE ȘI BADGE-URI -->
+
         <section id="abonamente" class="sectiune">
             <div class="container">
                 <div class="text-center titlu-sectiune">
@@ -191,7 +227,8 @@
                 <div class="row g-4">
                     <div class="col-md-6 col-xl-3">
                         <div class="card h-100 card-abonament">
-                            <img src="assets/fitness-dumbbells.jpg" class="card-img-top imagine-card" alt="Antrenament cu gantere pentru abonamentul Start">
+                            <img src="assets/fitness-dumbbells.jpg" class="card-img-top imagine-card"
+                                alt="Antrenament cu gantere pentru abonamentul Start">
                             <div class="card-body">
                                 <span class="badge text-bg-success">Disponibil</span>
                                 <h3 class="card-title h5 mt-3">Start</h3>
@@ -203,7 +240,8 @@
                     </div>
                     <div class="col-md-6 col-xl-3">
                         <div class="card h-100 card-abonament">
-                            <img src="assets/yoga.jpg" class="card-img-top imagine-card" alt="Exercițiu de yoga pentru abonamentul Yoga">
+                            <img src="assets/yoga.jpg" class="card-img-top imagine-card"
+                                alt="Exercițiu de yoga pentru abonamentul Yoga">
                             <div class="card-body">
                                 <span class="badge text-bg-info">Ofertă specială</span>
                                 <h3 class="card-title h5 mt-3">Yoga</h3>
@@ -215,7 +253,8 @@
                     </div>
                     <div class="col-md-6 col-xl-3">
                         <div class="card h-100 card-abonament">
-                            <img src="assets/fitness-grup.jpg" class="card-img-top imagine-card" alt="Grup de persoane la un antrenament de fitness pentru abonamentul Plus">
+                            <img src="assets/fitness-grup.jpg" class="card-img-top imagine-card"
+                                alt="Grup de persoane la un antrenament de fitness pentru abonamentul Plus">
                             <div class="card-body">
                                 <span class="badge text-bg-success">Disponibil</span>
                                 <h3 class="card-title h5 mt-3">Plus</h3>
@@ -227,7 +266,8 @@
                     </div>
                     <div class="col-md-6 col-xl-3">
                         <div class="card h-100 card-abonament">
-                            <img src="assets/yoga-pereche.jpg" class="card-img-top imagine-card" alt="Două persoane care practică yoga împreună pentru abonamentul Premium">
+                            <img src="assets/yoga-pereche.jpg" class="card-img-top imagine-card"
+                                alt="Două persoane care practică yoga împreună pentru abonamentul Premium">
                             <div class="card-body">
                                 <span class="badge text-bg-warning">Locuri limitate</span>
                                 <h3 class="card-title h5 mt-3">Premium</h3>
@@ -238,28 +278,54 @@
                         </div>
                     </div>
                 </div>
-                <p class="text-center nota-pret">Prețurile sunt orientative și au rol demonstrativ în cadrul proiectului.</p>
+                <p class="text-center nota-pret">Prețurile sunt orientative și au rol demonstrativ în cadrul
+                    proiectului.</p>
             </div>
         </section>
 
-        <!-- SECȚIUNEA 4: PROGRAM + COMPONENTA ACCORDION -->
+
         <section id="program" class="sectiune fundal-deschis">
             <div class="container">
                 <div class="row g-4 align-items-start">
                     <div class="col-lg-6">
                         <h2>Program săptămânal</h2>
-                        <p>Clasele sunt organizate pe parcursul întregii săptămâni. Programul de mai jos este un exemplu de orar pentru studio.</p>
+                        <p>Clasele sunt organizate pe parcursul întregii săptămâni. Programul de mai jos este un exemplu
+                            de orar pentru studio.</p>
                         <div class="table-responsive">
                             <table class="table table-striped table-hover">
                                 <thead class="table-dark">
-                                    <tr><th scope="col">Ziua</th><th scope="col">Clasa</th><th scope="col">Ora</th></tr>
+                                    <tr>
+                                        <th scope="col">Ziua</th>
+                                        <th scope="col">Clasa</th>
+                                        <th scope="col">Ora</th>
+                                    </tr>
                                 </thead>
                                 <tbody>
-                                    <tr><td>Luni</td><td>Strength</td><td>18:00</td></tr>
-                                    <tr><td>Marți</td><td>Yoga Flow</td><td>17:30</td></tr>
-                                    <tr><td>Miercuri</td><td>Cardio</td><td>18:00</td></tr>
-                                    <tr><td>Joi</td><td>Relaxare</td><td>19:00</td></tr>
-                                    <tr><td>Sâmbătă</td><td>Yoga Flow</td><td>10:00</td></tr>
+                                    <tr>
+                                        <td>Luni</td>
+                                        <td>Strength</td>
+                                        <td>18:00</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Marți</td>
+                                        <td>Yoga Flow</td>
+                                        <td>17:30</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Miercuri</td>
+                                        <td>Cardio</td>
+                                        <td>18:00</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Joi</td>
+                                        <td>Relaxare</td>
+                                        <td>19:00</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Sâmbătă</td>
+                                        <td>Yoga Flow</td>
+                                        <td>10:00</td>
+                                    </tr>
                                 </tbody>
                             </table>
                         </div>
@@ -270,26 +336,39 @@
                         <div class="accordion" id="intrebariMove">
                             <div class="accordion-item">
                                 <h3 class="accordion-header">
-                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#raspunsUnu" aria-expanded="true" aria-controls="raspunsUnu">Pot participa dacă sunt începător?</button>
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#raspunsUnu" aria-expanded="true" aria-controls="raspunsUnu">Pot
+                                        participa dacă sunt începător?</button>
                                 </h3>
-                                <div id="raspunsUnu" class="accordion-collapse collapse show" data-bs-parent="#intrebariMove">
-                                    <div class="accordion-body">Da. Clasele pot fi adaptate nivelului de pregătire, iar instructorii te pot ajuta să începi treptat.</div>
+                                <div id="raspunsUnu" class="accordion-collapse collapse show"
+                                    data-bs-parent="#intrebariMove">
+                                    <div class="accordion-body">Da. Clasele pot fi adaptate nivelului de pregătire, iar
+                                        instructorii te pot ajuta să începi treptat.</div>
                                 </div>
                             </div>
                             <div class="accordion-item">
                                 <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#raspunsDoi" aria-expanded="false" aria-controls="raspunsDoi">Ce trebuie să aduc la antrenament?</button>
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#raspunsDoi" aria-expanded="false" aria-controls="raspunsDoi">Ce
+                                        trebuie să aduc la antrenament?</button>
                                 </h3>
-                                <div id="raspunsDoi" class="accordion-collapse collapse" data-bs-parent="#intrebariMove">
-                                    <div class="accordion-body">Ai nevoie de echipament sportiv, încălțăminte adecvată și o sticlă cu apă. Pentru clasele de yoga, saltelele sunt disponibile în studio.</div>
+                                <div id="raspunsDoi" class="accordion-collapse collapse"
+                                    data-bs-parent="#intrebariMove">
+                                    <div class="accordion-body">Ai nevoie de echipament sportiv, încălțăminte adecvată
+                                        și o sticlă cu apă. Pentru clasele de yoga, saltelele sunt disponibile în
+                                        studio.</div>
                                 </div>
                             </div>
                             <div class="accordion-item">
                                 <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#raspunsTrei" aria-expanded="false" aria-controls="raspunsTrei">Cum rezerv o ședință?</button>
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#raspunsTrei" aria-expanded="false"
+                                        aria-controls="raspunsTrei">Cum rezerv o ședință?</button>
                                 </h3>
-                                <div id="raspunsTrei" class="accordion-collapse collapse" data-bs-parent="#intrebariMove">
-                                    <div class="accordion-body">Ne poți contacta prin telefon sau e-mail pentru a verifica locurile disponibile și pentru a face o rezervare.</div>
+                                <div id="raspunsTrei" class="accordion-collapse collapse"
+                                    data-bs-parent="#intrebariMove">
+                                    <div class="accordion-body">Ne poți contacta prin telefon sau e-mail pentru a
+                                        verifica locurile disponibile și pentru a face o rezervare.</div>
                                 </div>
                             </div>
                         </div>
@@ -299,7 +378,7 @@
         </section>
     </main>
 
-    <!-- FOOTER -->
+
     <footer id="contact" class="footer">
         <div class="container">
             <div class="row g-4">
@@ -309,15 +388,19 @@
                 </div>
                 <div class="col-md-4">
                     <h3>Contact</h3>
-                    <p>Telefon: <a href="tel:+40700000000">+40 700 000 000</a></p>
-                    <p>E-mail: <a href="mailto:contact@movestudio.ro">contact@movestudio.ro</a></p>
-                    <p>Adresă: Strada Sportului nr. 10, România</p>
+                    <p><i class="bi bi-telephone-fill"></i> <a href="tel:+40700000000">+40 700 000 000</a></p>
+                    <p><i class="bi bi-envelope-fill"></i> <a
+                            href="mailto:contact@movestudio.ro">contact@movestudio.ro</a></p>
+                    <p><i class="bi bi-geo-alt-fill"></i> Strada Sportului nr. 10, România</p>
                 </div>
                 <div class="col-md-3">
                     <h3>Urmărește-ne</h3>
-                    <a class="social-link" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">f</a>
-                    <a class="social-link" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">◎</a>
-                    <a class="social-link" href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok">♪</a>
+                    <a class="social-link" href="https://www.facebook.com/" target="_blank" rel="noopener"
+                        aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                    <a class="social-link" href="https://www.instagram.com/" target="_blank" rel="noopener"
+                        aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a class="social-link" href="https://www.tiktok.com/" target="_blank" rel="noopener"
+                        aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
                 </div>
             </div>
             <div class="copyright">
@@ -326,7 +409,10 @@
         </div>
     </footer>
 
-    <!-- JavaScript-ul Bootstrap activează meniul mobil, caruselul și accordion-ul -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
 </body>
+
 </html>
